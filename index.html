@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Comprehensive Fundamental Analysis Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:Segoe UI, sans-serif;
+  background:#2b2b2b;
+  color:#f2f2f2;
+}
+h1,h2{
+  background:linear-gradient(90deg,#ffffff,#ffd700);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.container{
+  padding:30px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:25px;
+}
+.card{
+  background:#3a3a3a;
+  border-radius:18px;
+  padding:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+.metric{
+  font-size:18px;
+  margin:8px 0;
+}
+.good{color:#00ff9c;}
+.bad{color:#ff6b6b;}
+.warn{color:#ffd700;}
+
+.verdict{
+  font-size:28px;
+  padding:20px;
+  text-align:center;
+  border-radius:16px;
+  background:#ff6b6b;
+  color:#000;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card" style="grid-column:1/-1">
+  <h1>Fundamental Analysis Dashboard</h1>
+  <div class="metric">CMP: <b>₹78.82</b></div>
+  <div class="metric">Market Capitalization: <b>₹31,085 Cr</b></div>
+</div>
+
+<div class="card">
+  <h2>Profitability</h2>
+  <div class="metric bad">ROE: 5.81%</div>
+  <div class="metric bad">ROCE: 4.91%</div>
+  <div class="metric warn">Returns below cost of capital</div>
+</div>
+
+<div class="card">
+  <h2>Balance Sheet</h2>
+  <div class="metric bad">Total Debt: ₹29,567 Cr</div>
+  <div class="metric bad">Debt ≈ 95% of Market Cap</div>
+  <div class="metric warn">High financial leverage risk</div>
+</div>
+
+<div class="card">
+  <h2>Valuation Signals</h2>
+  <div class="metric bad">PEG Ratio: –8.38</div>
+  <div class="metric bad">Earnings growth negative / unstable</div>
+  <div class="metric warn">Premium pricing requires turnaround</div>
+</div>
+
+<div class="card">
+  <h2>Ownership & Governance</h2>
+  <div class="metric good">Promoter Holding: 81.8%</div>
+  <div class="metric good">PSU backing</div>
+  <div class="metric warn">Execution efficiency remains concern</div>
+</div>
+
+<div class="card">
+  <h2>Green Flags</h2>
+  <ul>
+    <li class="good">Strong promoter holding</li>
+    <li class="good">Government renewable focus</li>
+    <li class="good">Strategic hydro & power assets</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Red Flags</h2>
+  <ul>
+    <li class="bad">Sub-par ROE & ROCE</li>
+    <li class="bad">Extremely high debt</li>
+    <li class="bad">Negative PEG</li>
+    <li class="bad">Low capital efficiency</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Geopolitical & Policy Factors</h2>
+  <ul>
+    <li class="good">Renewable & hydro incentives</li>
+    <li class="warn">Policy delays impact execution</li>
+    <li class="warn">Interest rate sensitivity</li>
+  </ul>
+</div>
+
+<div class="card" style="grid-column:1/-1">
+  <h2>Valuation Conclusion</h2>
+  <div class="verdict">
+    CMP ₹78.82 reflects a PREMIUM to current fundamentals
+  </div>
+</div>
+
+</div>
+
+</body>
+</html>
